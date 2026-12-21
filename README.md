@@ -28,5 +28,5 @@ Tech Stack: Java / JavaScript, PostgreSQL, REST APIs, Tailwind CSS
 
 📫 Connect With Me
 
-• LinkedIn: linkedin.com/in/ambashiru
+• LinkedIn: https://linkedin.com/in/ambashiru
 • Email: ambashiru@proton.me
