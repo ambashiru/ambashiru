@@ -1,44 +1,32 @@
-### Hi, I'm Mohammed Bashiru Adam 👋
+Hi there, I'm Mohammed Bashiru Adam 👋
 
-I am a computer science student and software builder based in Ghana, focused on mastering **computer science from first principles**—from hardware logic and memory management up to algorithms, operating systems, and distributed software.
+I am a Java Software Engineer focused on backend and full-stack development, building secure RESTful APIs, relational database architectures, and practical web applications.
 
----
+🛠️ Tech Stack
 
-### 🧠 Current Focus & CS Mastery Roadmap
-- **Foundations & Low-Level Systems:** Working systematically through *Code* (Petzold), *Think Python*, and *The C Programming Language (K&R)*.
-- **Algorithms & Mathematics:** Discrete Mathematics, Data Structures, and algorithmic problem-solving.
-- **Systems Architecture:** Computer Organization (*CS:APP*), Operating Systems (*OSTEP*), Networking, and Data-Intensive Applications.
+Backend & Java Ecosystem
+• Languages: Java (17+), SQL, JavaScript (ES6+), TypeScript, Python
+• Frameworks: Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate, Spring AI
+• APIs & Architecture: RESTful Web Services, Microservices Fundamentals, JSON, Maven
+Databases & Cloud
+• Databases: PostgreSQL, Supabase
+• Infrastructure & Tools: Git, GitHub, Linux, Windows Server, Microsoft 365 / Entra ID
+Frontend
+• Web: React, Next.js, HTML5, CSS3, Tailwind CSS
 
----
+🚀 Featured Projects
 
-### 🛠️ Core Technologies
-- **Languages:** Python • C • C++ • Java • JavaScript
-- **Tools & Environment:** Linux / Bash • Git & GitHub • VS Code • SQL
+• Remote Job & Freelance Application Tracker (Full-Stack Mini-CRM)
+A full-stack CRUD web application designed to track job applications, interview pipelines, and dynamic status metrics in real time using relational database persistence.
+Tech Stack: Java / JavaScript, PostgreSQL, REST APIs, Tailwind CSS
 
----
+🎯 Current Focus
 
-### 📌 Featured Repositories
-- **[cs-foundations-notes](https://github.com)** — Chapter summaries, proofs, and from-scratch C/Python implementations from core CS textbooks.
+• Building end-to-end full-stack applications with Spring Boot, Spring Security, and PostgreSQL.
+• Exploring Spring AI and Python-based agentic workflows to integrate intelligent automation into backend services.
+• Open to Remote Java Developer, Backend Engineer, and Full-Stack Java Software Engineer opportunities.
 
+📫 Connect With Me
 
----
-
-### 📫 Connect
-- **GitHub:** https://github.com/ambashiru/
-- **LinkedIn:** www.linkedin.com/in/ambashiru/
-
-
-<!--
-**ambashiru/ambashiru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• LinkedIn: linkedin.com/in/ambashiru
+• Email: ambashiru@proton.me
